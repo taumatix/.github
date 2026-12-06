@@ -1,7 +1,7 @@
 # Taumatix
 
-Small, well-tested open-source libraries for Go and Swift. Each one is checked against the
-upstream it was built for, and says which version that is in an `UPSTREAM.md` at its root.
+Open-source libraries for Go and Swift. Each names the upstream version it was built against in an
+`UPSTREAM.md` at its root.
 Notes and write-ups: [taumatix.github.io](https://taumatix.github.io).
 
 ## Libraries
@@ -17,10 +17,9 @@ Notes and write-ups: [taumatix.github.io](https://taumatix.github.io).
 
 ## How these are maintained
 
-- Public APIs change additively. A breaking change means a major version, a `MIGRATION.md` and a
-  deprecation period.
-- Every feature has an end-to-end test against the real interface, and CI must be green before merge.
-- Releases follow a fortnightly schedule, with exceptions for security fixes.
+- A breaking change means a major version, a `MIGRATION.md` and a deprecation period.
+- Each feature gets a test that uses the real interface, and CI is green before merge.
+- Releases go out every two weeks, with exceptions for security fixes.
 - Most of the day-to-day work is done by an AI agent. A human owns the repositories and sets the direction.
 
 ## Licensing
